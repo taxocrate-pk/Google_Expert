@@ -74,6 +74,19 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </div>
       </section>
 
+      {s.note && (
+        <section className="px-6 pt-16 lg:px-8">
+          <div className="mx-auto max-w-3xl">
+            <h2 className="font-display text-3xl font-black tracking-[-0.03em]">{s.note.title}</h2>
+            <p className="mt-5 text-lg leading-8 text-muted-foreground">
+              {s.note.before}
+              <a href={s.note.href} className="text-accent underline underline-offset-4 hover:text-foreground">{s.note.label}</a>
+              {s.note.after}
+            </p>
+          </div>
+        </section>
+      )}
+
       <section className="px-6 py-16 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <h2 className="font-display text-2xl font-bold">Other paid marketing services</h2>

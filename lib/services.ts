@@ -11,6 +11,7 @@ export type Service = {
   points: { title: string; text: string }[]
   sections: { title: string; body: (string | string[])[] }[]
   faqs: { q: string; a: string }[]
+  note?: { title: string; before: string; href: string; label: string; after: string }
 }
 
 export const services: Service[] = [
@@ -58,6 +59,13 @@ export const services: Service[] = [
       { q: "Do you need access to my account?", a: "Yes, as a manager on your own Google Ads account. If you do not have one, we create it in your name, so you always keep ownership." },
       { q: "Is the ad spend included in your fee?", a: "No. Ad spend is paid directly to Google from your card. Our management fee is separate and fixed — see the pricing page." },
     ],
+    note: {
+      title: "When the landing page needs work",
+      before: "Good ads cannot fix a slow or unclear landing page. Our landing page recommendations tell you what to change; if the page or the whole site needs a redesign or rebuild, our sister team takes that on: ",
+      href: "https://digitocrate.com/web-development/",
+      label: "website and landing page design by Digitocrate",
+      after: ".",
+    },
   },
   {
     slug: "google-ads-audit",
