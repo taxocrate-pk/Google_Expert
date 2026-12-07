@@ -5,7 +5,7 @@ export const site = {
   phone: "+92 333 2316871",
   phoneHref: "https://wa.me/923332316871",
   whatsapp: "https://wa.me/923332316871",
-  address: "Office No. 5, 2nd Floor, Laraib Plaza, Karachi Company, G-9 Markaz, Islamabad, Pakistan",
+  address: "Laraib Plaza, Karachi Company, G-9 Markaz, Islamabad, Pakistan",
 }
 
 export const nav = [

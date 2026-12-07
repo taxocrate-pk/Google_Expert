@@ -28,7 +28,7 @@ const org = {
   logo: `${site.url}/google-expert-logo.webp`,
   email: site.email,
   telephone: site.phone,
-  address: { "@type": "PostalAddress", streetAddress: "Office No. 5, 2nd Floor, Laraib Plaza, G-9 Markaz", addressLocality: "Islamabad", addressCountry: "PK" },
+  address: { "@type": "PostalAddress", streetAddress: "Laraib Plaza, Karachi Company, G-9 Markaz", addressLocality: "Islamabad", addressCountry: "PK" },
   areaServed: ["GB", "US", "CA", "AE", "SA", "AU", "PK"],
   parentOrganization: { "@type": "Organization", name: "Digitocrate", url: "https://digitocrate.com/" },
 }
