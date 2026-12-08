@@ -32,6 +32,7 @@ export default function Home() {
             <h1 className="font-display text-5xl font-black leading-[.95] tracking-[-0.05em] sm:text-7xl lg:text-[5.6rem]">
               Google Ads management that <span className="text-accent">pays back.</span>
             </h1>
+            <h2 className="mt-4 text-2xl font-bold tracking-tight">Google Ads management for businesses in the UK, USA, UAE and Pakistan</h2>
             <p className="mt-8 max-w-xl text-lg leading-relaxed text-muted-foreground sm:text-xl">
               Google&apos;s Expert builds and runs Google Ads, Performance Max, YouTube and Meta campaigns for businesses in the UK, USA, Canada, UAE, Australia and Pakistan — measured by cost per lead, not clicks.
             </p>

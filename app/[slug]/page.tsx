@@ -35,6 +35,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           <h1 className="font-display text-5xl font-black leading-[.98] tracking-[-0.045em] sm:text-6xl lg:text-7xl">
             {s.h1} <span className="text-accent">{s.accent}</span>
           </h1>
+          <h2 className="mt-4 text-2xl font-bold tracking-tight">{s.h1.split(/[:—–]/)[0].trim()}</h2>
           <p className="mt-8 max-w-3xl text-lg leading-relaxed text-muted-foreground sm:text-xl">{s.intro}</p>
           <div className="mt-10 flex flex-col gap-4 sm:flex-row">
             <Link href="/contact/" className="group inline-flex items-center justify-center gap-3 rounded-full bg-accent px-7 py-4 font-semibold text-accent-foreground transition hover:shadow-xl hover:shadow-accent/25">
