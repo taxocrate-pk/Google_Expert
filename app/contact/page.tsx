@@ -5,7 +5,7 @@ import { site } from "@/lib/site"
 
 export const metadata = {
   title: "Contact Google's Expert | Free Google Ads Audit",
-  description: "Contact Google's Expert for a free Google Ads audit: WhatsApp +92 331 6644789 or email hello@googlesexpert.com. Office in G-9 Markaz, Islamabad.",
+  description: "Contact Google's Expert for a free Google Ads audit: WhatsApp +92 333 2316871 or email hello@googlesexpert.com. Office in G-9 Markaz, Islamabad.",
   alternates: { canonical: "/contact/" },
 }
 

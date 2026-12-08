@@ -4,7 +4,7 @@ import Link from "next/link"
 import Image from "next/image"
 import { useState } from "react"
 import { Menu, X } from "lucide-react"
-import { nav } from "@/lib/site"
+import { nav, site } from "@/lib/site"
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false)
@@ -22,6 +22,7 @@ export function SiteHeader() {
           ))}
         </nav>
         <div className="flex items-center gap-3">
+          <a href={site.whatsapp} target="_blank" rel="noopener noreferrer" className="hidden text-sm font-semibold text-foreground transition-colors hover:text-accent sm:inline-flex">WhatsApp</a>
           <Link href="/contact/" className="hidden rounded-full bg-accent px-5 py-2 text-sm font-semibold text-accent-foreground transition hover:shadow-lg hover:shadow-accent/25 sm:inline-flex">
             Free audit
           </Link>

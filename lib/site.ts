@@ -2,10 +2,10 @@ export const site = {
   name: "Google's Expert",
   url: "https://www.googlesexpert.com",
   email: "hello@googlesexpert.com",
-  phone: "+92 331 6644789",
-  phoneHref: "tel:+923316644789",
-  whatsapp: "https://wa.me/923316644789",
-  address: "Office No. 5, 2nd Floor, Laraib Plaza, Karachi Company, G-9 Markaz, Islamabad, Pakistan",
+  phone: "+92 333 2316871",
+  phoneHref: "https://wa.me/923332316871",
+  whatsapp: "https://wa.me/923332316871",
+  address: "Laraib Plaza, Karachi Company, G-9 Markaz, Islamabad, Pakistan",
 }
 
 export const nav = [

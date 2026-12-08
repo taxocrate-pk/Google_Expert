@@ -22,7 +22,7 @@ export function ContactForm() {
         e.preventDefault()
         const f = new FormData(e.currentTarget)
         const msg = `Name: ${f.get("name")}\nEmail: ${f.get("email")}\nWebsite: ${f.get("website") || "-"}\nMonthly ad budget: ${f.get("budget") || "-"}\n${f.get("message")}`
-        window.open(`https://wa.me/923316644789?text=${encodeURIComponent(msg)}`, "_blank")
+        window.open(`https://wa.me/923332316871?text=${encodeURIComponent(msg)}`, "_blank")
         setSent(true)
       }}
     >
